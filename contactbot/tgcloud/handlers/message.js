@@ -21,7 +21,7 @@ export default async function (message, ctx) {
   // Users' commands are not forwarded.
   if (message.text?.startsWith('/')) {
     if (message.text === "/start") {
-      api.sendMessage({
+      await api.sendMessage({
         chat_id: message.from.id,
         text: WELCOME_MESSAGE
       });

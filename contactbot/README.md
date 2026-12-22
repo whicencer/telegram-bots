@@ -15,11 +15,12 @@ replacement for services like [@LivegramBot](https://t.me/LivegramBot).
 You need [Node.js](https://nodejs.org) 18 or newer.
 
 ```bash
-git clone https://github.com/whicencer/telegram-bots.git contactbot
+npx degit whicencer/telegram-bots/contactbot contactbot
 cd contactbot
 npm install
 ```
 
+The first command downloads only this bot, not the whole repository.
 `npm install` also installs the `tgcloud` CLI used below.
 
 ## Deploy

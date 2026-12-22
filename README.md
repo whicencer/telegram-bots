@@ -15,3 +15,8 @@ free and you don't need a server of your own.
 
 Every bot lives in its own folder and works independently of the others. Pick one
 from the table, open its folder and follow the README there.
+
+## Need help?
+
+Want a bot installed, customized or built for your project?
+Message me on Telegram: [@whicencer](https://t.me/whicencer)
