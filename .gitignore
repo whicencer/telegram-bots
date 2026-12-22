@@ -1,0 +1,7 @@
+testbot/
+.env
+*.session
+__pycache__/
+node_modules/
+.tgcloud/
+.DS_Store
