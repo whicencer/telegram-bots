@@ -10,6 +10,7 @@ free and you don't need a server of your own.
 | Bot | What it does | Replaces |
 | --- | --- | --- |
 | [contactbot](./contactbot) | Receive and answer messages through a bot without showing your personal account | [@LivegramBot](https://t.me/LivegramBot) |
+| [spybot](./spybot) | Save the messages people send you and get notified when they are edited or deleted | [@SaveModUserBot](https://t.me/SaveModUserBot) |
 
 ## Getting started
 
