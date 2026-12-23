@@ -77,9 +77,6 @@ Saved messages are kept in the bot's database without a time limit, and whoever
 runs the bot can read them. This also applies to @logsy_bot: if you don't want to
 share your messages with its author, run your own copy.
 
-The people who write to you don't know that their messages are saved. Check that
-this is legal where you live, especially if you let others use your bot.
-
 ## Make it your own
 
 Open the project folder in Claude Code, Codex or another coding agent and paste:
